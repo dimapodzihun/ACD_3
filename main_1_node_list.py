@@ -112,11 +112,13 @@ class List:
       current=current.next
   #пошук за заданим ключем
   def find(self,data):
+    cnt_i=0
     current=self.head
     while current:
       if current.data==data:
-        return "Found!"
+        return "Found! "+f"index: {cnt_i}"
       current=current.next
+      cnt_i+=1
     return "Not found!"
 ll=List()
 #додавання елемента в список
